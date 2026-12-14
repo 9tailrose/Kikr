@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#4fc3ff" />
+  <title>Kikr</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <!-- Top bar: always visible -->
+  <div id="hud">
+    <div class="hud-pill" id="coins-pill"><span class="coin-icon"></span><span id="coins">0</span></div>
+    <div class="hud-center">
+      <div id="distance">0.0 m</div>
+      <div id="best">Best: 0.0 m</div>
+    </div>
+    <div class="hud-right">
+      <button class="icon-btn" id="mute-btn" title="Sound on/off">🔊</button>
+      <button class="btn btn-small" id="shop-btn">Shop</button>
+    </div>
+  </div>
+
+  <div id="hint">Click, tap, or press Space to start</div>
+
+  <!-- Result after each kick -->
+  <div id="result" class="panel hidden">
+    <div id="record-badge" class="hidden">NEW RECORD!</div>
+    <div class="result-label">Distance</div>
+    <div id="result-distance">0.0 m</div>
+    <div id="result-coins"><span class="coin-icon"></span> +<span id="result-coins-num">0</span></div>
+    <div class="result-buttons">
+      <button class="btn" id="again-btn">Kick again</button>
+      <button class="btn btn-alt" id="result-shop-btn">Shop</button>
+    </div>
+  </div>
+
+  <!-- Shop -->
+  <div id="shop" class="hidden">
+    <div class="shop-inner">
+      <div class="shop-header">
+        <h2>Skin Shop</h2>
+        <div class="hud-pill"><span class="coin-icon"></span><span id="shop-coins">0</span></div>
+        <button class="btn btn-small" id="shop-close">Close</button>
+      </div>
+      <div id="shop-grid"></div>
+    </div>
+  </div>
+
+  <!-- Order matters: each file adds to the global Kikr object. -->
+  <script src="js/utils.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/skins.js"></script>
+  <script src="js/zones.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/physics.js"></script>
+  <script src="js/character.js"></script>
+  <script src="js/background.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/meters.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
